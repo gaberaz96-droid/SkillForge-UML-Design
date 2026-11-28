@@ -1,0 +1,244 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36" version="28.2.8">
+  <diagram name="Page-1" id="2YBvvXClWsGukQMizWep">
+    <mxGraphModel dx="2276" dy="743" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="P5gAPSLglX06-uZjF2LX-4" value="Student&lt;div&gt;&lt;br&gt;&lt;/div&gt;" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;" parent="1" vertex="1">
+          <mxGeometry x="70" y="40" width="30" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="P5gAPSLglX06-uZjF2LX-15" value="" style="endArrow=none;dashed=1;html=1;rounded=0;strokeWidth=1;" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="81" y="760" as="sourcePoint" />
+            <mxPoint x="80.71000000000001" y="120" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="P5gAPSLglX06-uZjF2LX-16" value="UserService" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" parent="1" vertex="1">
+          <mxGeometry x="230" y="40" width="100" height="720" as="geometry" />
+        </mxCell>
+        <mxCell id="P5gAPSLglX06-uZjF2LX-17" value="CourseService" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" parent="1" vertex="1">
+          <mxGeometry x="420" y="40" width="100" height="720" as="geometry" />
+        </mxCell>
+        <mxCell id="P5gAPSLglX06-uZjF2LX-18" value="JSON Database Manager" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" parent="1" vertex="1">
+          <mxGeometry x="600" y="40" width="160" height="720" as="geometry" />
+        </mxCell>
+        <mxCell id="P5gAPSLglX06-uZjF2LX-20" value="" style="endArrow=classic;html=1;rounded=0;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="80" y="130" as="sourcePoint" />
+            <mxPoint x="275" y="130" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="210" y="130" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="P5gAPSLglX06-uZjF2LX-21" value="login" style="edgeLabel;resizable=0;html=1;;align=center;verticalAlign=middle;" parent="P5gAPSLglX06-uZjF2LX-20" connectable="0" vertex="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="P5gAPSLglX06-uZjF2LX-24" value="" style="endArrow=classic;html=1;rounded=0;" parent="1" target="P0XaAsU0zg-hiPAtteid-6" edge="1" source="P0XaAsU0zg-hiPAtteid-4">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="280" y="150" as="sourcePoint" />
+            <mxPoint x="480" y="150" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="P5gAPSLglX06-uZjF2LX-26" value="" style="endArrow=classic;html=1;rounded=0;dashed=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="680" y="180" as="sourcePoint" />
+            <mxPoint x="285" y="180" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="P5gAPSLglX06-uZjF2LX-27" value="Result" style="edgeLabel;resizable=0;html=1;;align=center;verticalAlign=middle;" parent="P5gAPSLglX06-uZjF2LX-26" connectable="0" vertex="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="70" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="P5gAPSLglX06-uZjF2LX-28" value="" style="endArrow=classic;html=1;rounded=0;dashed=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="275" y="230" as="sourcePoint" />
+            <mxPoint x="80" y="230" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="P5gAPSLglX06-uZjF2LX-29" value="Successful" style="edgeLabel;resizable=0;html=1;;align=center;verticalAlign=middle;" parent="P5gAPSLglX06-uZjF2LX-28" connectable="0" vertex="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="P5gAPSLglX06-uZjF2LX-31" value="" style="endArrow=classic;html=1;rounded=0;" parent="1" edge="1" target="P0XaAsU0zg-hiPAtteid-4">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="80" y="260" as="sourcePoint" />
+            <mxPoint x="470" y="260" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="P5gAPSLglX06-uZjF2LX-32" value="GetAvailableCourses" style="edgeLabel;resizable=0;html=1;;align=center;verticalAlign=middle;" parent="P5gAPSLglX06-uZjF2LX-31" connectable="0" vertex="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="70" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="P5gAPSLglX06-uZjF2LX-33" value="" style="endArrow=classic;html=1;rounded=0;" parent="1" target="P0XaAsU0zg-hiPAtteid-6" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="470" y="280" as="sourcePoint" />
+            <mxPoint x="670" y="280" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="600" y="280" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="P5gAPSLglX06-uZjF2LX-34" value="GetCoursesFromDB" style="edgeLabel;resizable=0;html=1;;align=center;verticalAlign=middle;" parent="P5gAPSLglX06-uZjF2LX-33" connectable="0" vertex="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="P5gAPSLglX06-uZjF2LX-35" value="" style="endArrow=classic;html=1;rounded=0;dashed=1;" parent="1" target="P0XaAsU0zg-hiPAtteid-4" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="680" y="310" as="sourcePoint" />
+            <mxPoint x="480" y="310" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="P5gAPSLglX06-uZjF2LX-36" value="Cousres" style="edgeLabel;resizable=0;html=1;;align=center;verticalAlign=middle;" parent="P5gAPSLglX06-uZjF2LX-35" connectable="0" vertex="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="P5gAPSLglX06-uZjF2LX-37" value="" style="endArrow=classic;html=1;rounded=0;dashed=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="470" y="330" as="sourcePoint" />
+            <mxPoint x="80" y="330" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="270" y="330" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="P5gAPSLglX06-uZjF2LX-38" value="Available courses" style="edgeLabel;resizable=0;html=1;;align=center;verticalAlign=middle;" parent="P5gAPSLglX06-uZjF2LX-37" connectable="0" vertex="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="75" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="P5gAPSLglX06-uZjF2LX-39" value="" style="endArrow=classic;html=1;rounded=0;" parent="1" target="P5gAPSLglX06-uZjF2LX-17" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="80" y="360" as="sourcePoint" />
+            <mxPoint x="280" y="360" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="210" y="360" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="P5gAPSLglX06-uZjF2LX-40" value="enroll(courseID)" style="edgeLabel;resizable=0;html=1;;align=center;verticalAlign=middle;" parent="P5gAPSLglX06-uZjF2LX-39" connectable="0" vertex="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="75" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="P5gAPSLglX06-uZjF2LX-43" value="&lt;font style=&quot;font-size: 10px;&quot;&gt;Alt&lt;br&gt;[login validation is true]&lt;/font&gt;" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;width=60;height=100;" parent="1" vertex="1">
+          <mxGeometry x="10" y="190" width="750" height="490" as="geometry" />
+        </mxCell>
+        <mxCell id="P5gAPSLglX06-uZjF2LX-41" value="" style="endArrow=classic;html=1;rounded=0;" parent="1" edge="1" target="P0XaAsU0zg-hiPAtteid-6">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="470" y="380" as="sourcePoint" />
+            <mxPoint x="680" y="380" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="600" y="380" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="P5gAPSLglX06-uZjF2LX-42" value="CheckAvailability(courseID)" style="edgeLabel;resizable=0;html=1;;align=center;verticalAlign=middle;" parent="P5gAPSLglX06-uZjF2LX-41" connectable="0" vertex="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="P5gAPSLglX06-uZjF2LX-44" value="" style="endArrow=classic;html=1;rounded=0;dashed=1;" parent="1" edge="1" target="P0XaAsU0zg-hiPAtteid-4">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="680" y="444.71" as="sourcePoint" />
+            <mxPoint x="470" y="444.71" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="P5gAPSLglX06-uZjF2LX-45" value="Course availalble" style="edgeLabel;resizable=0;html=1;;align=center;verticalAlign=middle;" parent="P5gAPSLglX06-uZjF2LX-44" connectable="0" vertex="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="P5gAPSLglX06-uZjF2LX-47" value="" style="endArrow=classic;html=1;rounded=0;dashed=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="470" y="470" as="sourcePoint" />
+            <mxPoint x="80" y="470" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="270" y="470" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="P5gAPSLglX06-uZjF2LX-48" value="Enrollment successful" style="edgeLabel;resizable=0;html=1;;align=center;verticalAlign=middle;" parent="P5gAPSLglX06-uZjF2LX-47" connectable="0" vertex="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="75" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="P5gAPSLglX06-uZjF2LX-46" value="&lt;font style=&quot;font-size: 10px;&quot;&gt;Alt&lt;br&gt;[if course available]&lt;/font&gt;" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;width=50;height=60;" parent="1" vertex="1">
+          <mxGeometry x="20" y="400" width="700" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="P5gAPSLglX06-uZjF2LX-49" value="" style="endArrow=none;dashed=1;html=1;rounded=0;entryX=1.003;entryY=0.452;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.003;exitY=0.449;exitDx=0;exitDy=0;exitPerimeter=0;" parent="1" source="P5gAPSLglX06-uZjF2LX-46" target="P5gAPSLglX06-uZjF2LX-46" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="370" y="700" as="sourcePoint" />
+            <mxPoint x="420" y="650" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="P5gAPSLglX06-uZjF2LX-52" value="" style="endArrow=classic;html=1;rounded=0;dashed=1;" parent="1" edge="1" target="P0XaAsU0zg-hiPAtteid-4">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="680" y="530" as="sourcePoint" />
+            <mxPoint x="470" y="530" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="P5gAPSLglX06-uZjF2LX-53" value="Course unavailable" style="edgeLabel;resizable=0;html=1;;align=center;verticalAlign=middle;" parent="P5gAPSLglX06-uZjF2LX-52" connectable="0" vertex="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="P5gAPSLglX06-uZjF2LX-54" value="" style="endArrow=classic;html=1;rounded=0;dashed=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="470" y="560" as="sourcePoint" />
+            <mxPoint x="80" y="560" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="P5gAPSLglX06-uZjF2LX-55" value="Enrollment Failed" style="edgeLabel;resizable=0;html=1;;align=center;verticalAlign=middle;" parent="P5gAPSLglX06-uZjF2LX-54" connectable="0" vertex="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="75" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="P5gAPSLglX06-uZjF2LX-56" value="" style="endArrow=none;dashed=1;html=1;rounded=0;entryX=0.997;entryY=0.665;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0;exitY=0.904;exitDx=0;exitDy=0;exitPerimeter=0;" parent="1" source="P5gAPSLglX06-uZjF2LX-43" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-40" y="632.45" as="sourcePoint" />
+            <mxPoint x="757.5999999999999" y="630.0000000000001" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="P5gAPSLglX06-uZjF2LX-57" value="" style="endArrow=classic;html=1;rounded=0;dashed=1;" parent="1" edge="1" source="P0XaAsU0zg-hiPAtteid-5">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="260" y="650" as="sourcePoint" />
+            <mxPoint x="80" y="650" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="P5gAPSLglX06-uZjF2LX-58" value="Login failed" style="edgeLabel;resizable=0;html=1;;align=center;verticalAlign=middle;" parent="P5gAPSLglX06-uZjF2LX-57" connectable="0" vertex="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="P5gAPSLglX06-uZjF2LX-59" value="&lt;font style=&quot;font-size: 8px;&quot;&gt;[else course&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 8px;&quot;&gt;&amp;nbsp;unavailable]&lt;/font&gt;&lt;/div&gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" parent="1" vertex="1">
+          <mxGeometry y="490" width="100" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="P5gAPSLglX06-uZjF2LX-61" value="&lt;font style=&quot;font-size: 8px;&quot;&gt;[else&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 8px;&quot;&gt;&amp;nbsp;Login Failed&lt;/font&gt;&lt;span style=&quot;font-size: 8px; background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;]&lt;/span&gt;&lt;/div&gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="-15" y="630" width="100" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="P0XaAsU0zg-hiPAtteid-2" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1" target="P0XaAsU0zg-hiPAtteid-4">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="285" y="150" as="sourcePoint" />
+            <mxPoint x="680" y="150" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="P0XaAsU0zg-hiPAtteid-3" value="validateLogin" style="edgeLabel;resizable=0;html=1;;align=center;verticalAlign=middle;" connectable="0" vertex="1" parent="P0XaAsU0zg-hiPAtteid-2">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="P0XaAsU0zg-hiPAtteid-4" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" vertex="1" parent="1">
+          <mxGeometry x="465" y="140" width="10" height="430" as="geometry" />
+        </mxCell>
+        <mxCell id="P0XaAsU0zg-hiPAtteid-6" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" vertex="1" parent="1">
+          <mxGeometry x="675" y="170" width="10" height="370" as="geometry" />
+        </mxCell>
+        <mxCell id="P0XaAsU0zg-hiPAtteid-5" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};gradientColor=none;fillColor=default;" vertex="1" parent="1">
+          <mxGeometry x="275" y="120" width="10" height="540" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
