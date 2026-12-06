@@ -106,10 +106,4 @@ For a project report or demonstration, the following order is recommended:
 - Keep the design synchronized with changes to the Java implementation.
 - Export presentation-ready SVG or PDF versions.
 
-## License
 
-No license file is included. Add a license if you intend to distribute the diagrams for reuse.
-
-## Author
-
-SkillForge system design documentation. Add contributor names and links here.
